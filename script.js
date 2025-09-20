@@ -1,6 +1,6 @@
 const buildings = [
-  { name: "Main Building", rooms: [
-      { name: "Conference Hall", capacity: 100, description: "Large hall suitable for meetings, events, and seminars." },
+  { name: "Søndre Campus, 11A", rooms: [
+      { name: "Those two sofas on the immediate right of the entrance to the library on the third floor", capacity: 6, description: "These sofas are perfect for group work. Even though they are supposedly located wihtin a library, it is culturaly apropriate to converce loudly with each other as long as the conversation has an occasional resemblance to actually studying" },
       { name: "Library Reading Room", capacity: 50, description: "Quiet space for study and group work." }
   ]},
   { name: "Technology Wing", rooms: [
