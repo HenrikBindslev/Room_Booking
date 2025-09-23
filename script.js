@@ -3,8 +3,8 @@ const buildings = [
       { name: "Those two sofas on the immediate right of the entrance to the library on the third floor", capacity: 6, description: "These sofas are perfect for group work. Even though they are supposedly located wihtin a library, it is culturaly apropriate to converce loudly with each other as long as the conversation has an occasional resemblance to actually studying" },
       { name: "Library Reading Room", capacity: 50, description: "Quiet space for study and group work." }
   ]},
-  { name: "Technology Wing", rooms: [
-      { name: "Computer Lab", capacity: 30, description: "Equipped with computers for training and workshops." },
+  { name: "Søndre Campus, 15A", rooms: [
+      { name: "The highly regarded round table perfectly placed at the end of the open corridor from building 14 to 15A on the second floor", capacity: 8, description: "This round table is perfect for outlaying (perhaps evil) schemes about a new world order, enjoy your lunch, or both" },
       { name: "Innovation Hub", capacity: 25, description: "Flexible space for project work and group collaboration." }
   ]}
 ];
